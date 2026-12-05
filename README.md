@@ -131,6 +131,10 @@ Through this project, I practised:
 **Project:** AutoHub – Car Sales Website  
 **Developed as:** University ICT Project  
 **Technologies:** HTML5 and CSS3
+##Group Members
+1.Moiz Khalid (26f-0535)
+2.Umer Azeem (26f-0733)
+3.Aryan Zahid (26f-0526)
 
 ---
 
