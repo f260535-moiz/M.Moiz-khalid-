@@ -1,0 +1,303 @@
+
+/* Footer */
+footer {
+    background-color: #0b1e33;
+    color: white;
+    padding: 35px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Footer Logo */
+footer h3 {
+    font-size: 28px;
+    color: white;
+}
+
+footer h3 span {
+    color: #1684e8;
+}
+
+/* Footer Navigation Links */
+footer div a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 16px;
+}
+
+footer div a:hover {
+    color: #1684e8;
+}
+
+/* Social Media Links */
+footer div:last-child a {
+    font-size: 20px;
+    margin: 0 8px;
+}
+
+
+
+
+
+
+
+
+/* Header */
+header {
+    background-color: #0b1e33;
+    color: white;
+    height: 100px;
+    padding: 0 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    font-size: 36px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #1684e8;
+}
+
+/* Navigation */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.header a:hover {
+    color: #1684e8;
+}
+
+/* Get a Quote Button */
+.quote {
+    background-color: #1684e8;
+    color: white;
+    text-decoration: none;
+    padding: 17px 28px;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.quote:hover {
+    background-color: #0865bd;
+}
+
+
+
+
+
+
+.cars-hero {
+    min-height: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 45px 7%;
+    color: white;
+    background: linear-gradient(135deg, #07172a 0%, #102b49 55%, #0b1c30 100%);
+}
+
+.cars-hero .hero-tag,
+.section-tag {
+    color: #2389f5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 0 0 12px;
+}
+
+.cars-hero h1 {
+    font-size: 52px;
+    margin: 0 0 10px;
+}
+
+.cars-hero h1 span {
+    color: #2389f5;
+}
+
+.cars-hero div > p:last-child {
+    color: #e5edf7;
+    font-size: 17px;
+    margin: 0;
+}
+
+.listing-section {
+    padding: 55px 5%;
+    background: #f7f9fc;
+}
+
+.listing-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.listing-heading h2 {
+    color: #0b1c30;
+    font-size: 34px;
+    margin: 0 0 8px;
+}
+
+.listing-heading > p:last-child {
+    color: #53657a;
+    margin: 0;
+}
+
+.listing-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.listing-card {
+    background: white;
+    border: 1px solid #dce2e9;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.listing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 24px rgba(11, 28, 48, 0.12);
+}
+
+.listing-card img {
+    width: 100%;
+    height: 180px;
+    display: block;
+    object-fit: cover;
+}
+
+.listing-info {
+    padding: 16px;
+}
+
+.car-category {
+    color: #718096;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0 0 7px;
+}
+
+.listing-info h3 {
+    color: #0b1c30;
+    font-size: 18px;
+    min-height: 44px;
+    margin: 0 0 7px;
+}
+
+.listing-price {
+    color: #0967ce;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.listing-details {
+    color: #53657a;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0 0 16px;
+}
+
+.details-link {
+    display: inline-block;
+    background: #1976df;
+    color: white;
+    text-decoration: none;
+    padding: 10px 17px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+
+.details-link:hover {
+    background: #075bb5;
+}
+
+.listing-note {
+    text-align: center;
+    color: #718096;
+    font-size: 12px;
+    margin: 28px 0 0;
+}
+
+.cars-cta {
+    text-align: center;
+    color: white;
+    padding: 38px 15px;
+    background: linear-gradient(135deg, #0b1c30 0%, #123d68 55%, #0b1c30 100%);
+}
+
+.cars-cta h2 {
+    font-size: 28px;
+    margin: 0 0 8px;
+}
+
+.cars-cta p {
+    margin: 0 0 18px;
+}
+
+.cars-cta a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 10px 28px;
+    border-radius: 7px;
+}
+
+.cars-cta a:hover {
+    background: white;
+    color: #0b1c30;
+}
+
+@media (max-width: 1000px) {
+    .listing-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .cars-hero h1 {
+        font-size: 40px;
+    }
+
+    .listing-section {
+        padding: 40px 6%;
+    }
+
+    .listing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .listing-card img {
+        height: 210px;
+    }
+
+    .listing-heading h2 {
+        font-size: 28px;
+    }
+}
