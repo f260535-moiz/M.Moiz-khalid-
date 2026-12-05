@@ -8,7 +8,7 @@ AutoHub is designed with a modern automotive theme, featuring a dark navy-blue c
 
 The main purpose of this project is to demonstrate practical knowledge of HTML and CSS by creating a multi-page website.
 
-## ✨ Website Features
+## ✨ Website Features.
 
 - **Home Page:** Introduces AutoHub with a hero section, car background image, and featured vehicles.
 - **Cars Page:** Displays available vehicles with images, prices, and basic information.
